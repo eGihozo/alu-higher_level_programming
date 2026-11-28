@@ -1,0 +1,5 @@
+[33m850e3d7[m Move tests to tests/test_models
+[33mc071955[m Add edge case tests for Rectangle and Square
+[33m5296f8f[m Merge branch 'master' of https://github.com/eGihozo/alu-higher_level_programming
+[33mb24c2af[m Add python-almost_a_circle tasks 0-19
+[33m61751b0[m Add inf and nan tests for matrix_divided
